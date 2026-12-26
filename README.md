@@ -1,7 +1,7 @@
 
 # Abhishek Patel 
 
-Welcome to my portfolio! This repository contains the source code for my responsive portfolio website, built using HTML, CSS, and JavaScript.
+Welcome to my portfolio! 
 
 ## About Me
 
